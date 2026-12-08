@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "through_week": 12,
+ "through_week": 13,
  "weeks_covered": [
   1,
   2,
@@ -13,7 +13,8 @@
   9,
   10,
   11,
-  12
+  12,
+  13
  ],
  "teams": {
   "1": {
@@ -55,6 +56,98 @@
  },
  "players": [
   {
+   "id": 8439,
+   "name": "Aaron Rodgers",
+   "pos": "QB",
+   "pos_id": 1,
+   "pro_team": 0,
+   "eligible": [
+    0,
+    7,
+    20,
+    21
+   ],
+   "weekly": {
+    "1": 12.54,
+    "2": 3.98,
+    "3": 22.68,
+    "4": 21.96,
+    "5": 22.0,
+    "6": 16.02,
+    "7": 13.08,
+    "8": 4.88,
+    "10": 15.62,
+    "11": 15.98
+   },
+   "team_id": null,
+   "slot": null,
+   "slot_id": null,
+   "projected": null,
+   "last_rostered_week": 12
+  },
+  {
+   "id": 4597500,
+   "name": "Adonai Mitchell",
+   "pos": "WR",
+   "pos_id": 3,
+   "pro_team": 20,
+   "eligible": [
+    3,
+    4,
+    5,
+    7,
+    20,
+    21,
+    23
+   ],
+   "weekly": {
+    "9": 0.0,
+    "10": 7.4,
+    "11": 4.0,
+    "12": 14.0
+   },
+   "team_id": null,
+   "slot": null,
+   "slot_id": null,
+   "projected": null,
+   "last_rostered_week": 12
+  },
+  {
+   "id": 4360078,
+   "name": "Alec Pierce",
+   "pos": "WR",
+   "pos_id": 3,
+   "pro_team": 11,
+   "eligible": [
+    3,
+    4,
+    5,
+    7,
+    20,
+    21,
+    23
+   ],
+   "weekly": {
+    "1": 8.1,
+    "2": 1.6,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 0.0,
+    "7": 0.0,
+    "8": 0.0,
+    "9": 0.0,
+    "10": 0.0,
+    "11": 0.0,
+    "12": 0.0
+   },
+   "team_id": null,
+   "slot": null,
+   "slot_id": null,
+   "projected": null,
+   "last_rostered_week": 12
+  },
+  {
    "id": 3054850,
    "name": "Alvin Kamara",
    "pos": "RB",
@@ -77,6 +170,54 @@
    "slot_id": null,
    "projected": null,
    "last_rostered_week": 5
+  },
+  {
+   "id": 5081432,
+   "name": "Antonio Williams",
+   "pos": "WR",
+   "pos_id": 3,
+   "pro_team": 28,
+   "eligible": [
+    3,
+    4,
+    5,
+    7,
+    20,
+    21,
+    23,
+    25
+   ],
+   "weekly": {
+    "12": 5.2
+   },
+   "team_id": null,
+   "slot": null,
+   "slot_id": null,
+   "projected": null,
+   "last_rostered_week": 12
+  },
+  {
+   "id": -16003,
+   "name": "Bears D/ST",
+   "pos": "DST",
+   "pos_id": 16,
+   "pro_team": 3,
+   "eligible": [
+    16,
+    20,
+    21
+   ],
+   "weekly": {
+    "8": 10.0,
+    "9": 13.0,
+    "11": 15.0,
+    "12": -4.0
+   },
+   "team_id": null,
+   "slot": null,
+   "slot_id": null,
+   "projected": null,
+   "last_rostered_week": 12
   },
   {
    "id": 4241474,
@@ -130,35 +271,6 @@
    "slot_id": null,
    "projected": null,
    "last_rostered_week": 6
-  },
-  {
-   "id": -16007,
-   "name": "Broncos D/ST",
-   "pos": "DST",
-   "pos_id": 16,
-   "pro_team": 7,
-   "eligible": [
-    16,
-    20,
-    21
-   ],
-   "weekly": {
-    "1": 2.0,
-    "2": 9.0,
-    "3": 9.0,
-    "4": 1.0,
-    "5": 14.0,
-    "6": 11.0,
-    "7": 3.0,
-    "8": 1.0,
-    "9": 6.0,
-    "11": 12.0
-   },
-   "team_id": null,
-   "slot": null,
-   "slot_id": null,
-   "projected": null,
-   "last_rostered_week": 11
   },
   {
    "id": 2573079,
@@ -250,6 +362,62 @@
    "last_rostered_week": 3
   },
   {
+   "id": -16011,
+   "name": "Colts D/ST",
+   "pos": "DST",
+   "pos_id": 16,
+   "pro_team": 11,
+   "eligible": [
+    16,
+    20,
+    21
+   ],
+   "weekly": {
+    "10": 14.0,
+    "11": 2.0,
+    "12": 4.0
+   },
+   "team_id": null,
+   "slot": null,
+   "slot_id": null,
+   "projected": null,
+   "last_rostered_week": 12
+  },
+  {
+   "id": 3128429,
+   "name": "Courtland Sutton",
+   "pos": "WR",
+   "pos_id": 3,
+   "pro_team": 7,
+   "eligible": [
+    3,
+    4,
+    5,
+    7,
+    20,
+    21,
+    23
+   ],
+   "weekly": {
+    "1": 2.1,
+    "2": 4.0,
+    "3": 6.1,
+    "4": 0.9,
+    "5": 8.8,
+    "6": 2.9,
+    "7": 6.0,
+    "8": 7.3,
+    "9": 13.0,
+    "11": 0.0,
+    "12": 0.9
+   },
+   "team_id": null,
+   "slot": null,
+   "slot_id": null,
+   "projected": null,
+   "last_rostered_week": 12
+  },
+  {
    "id": -16006,
    "name": "Cowboys D/ST",
    "pos": "DST",
@@ -270,38 +438,6 @@
    "slot_id": null,
    "projected": null,
    "last_rostered_week": 9
-  },
-  {
-   "id": 4385690,
-   "name": "Dalton Kincaid",
-   "pos": "TE",
-   "pos_id": 4,
-   "pro_team": 2,
-   "eligible": [
-    5,
-    6,
-    7,
-    20,
-    21,
-    23
-   ],
-   "weekly": {
-    "1": 15.5,
-    "2": 19.0,
-    "3": 2.8,
-    "4": 1.2,
-    "5": 3.2,
-    "6": 7.3,
-    "8": 16.6,
-    "9": 4.3,
-    "10": 6.8,
-    "11": 0.0
-   },
-   "team_id": null,
-   "slot": null,
-   "slot_id": null,
-   "projected": null,
-   "last_rostered_week": 11
   },
   {
    "id": 4360238,
@@ -353,6 +489,55 @@
    "slot_id": null,
    "projected": null,
    "last_rostered_week": 10
+  },
+  {
+   "id": 2576925,
+   "name": "Darren Waller",
+   "pos": "TE",
+   "pos_id": 4,
+   "pro_team": 29,
+   "eligible": [
+    5,
+    6,
+    7,
+    20,
+    21,
+    23
+   ],
+   "weekly": {
+    "10": 3.4,
+    "11": 5.7,
+    "12": 1.9
+   },
+   "team_id": null,
+   "slot": null,
+   "slot_id": null,
+   "projected": null,
+   "last_rostered_week": 12
+  },
+  {
+   "id": 3930086,
+   "name": "Dawson Knox",
+   "pos": "TE",
+   "pos_id": 4,
+   "pro_team": 2,
+   "eligible": [
+    5,
+    6,
+    7,
+    20,
+    21,
+    23
+   ],
+   "weekly": {
+    "11": 4.1,
+    "12": 0.0
+   },
+   "team_id": null,
+   "slot": null,
+   "slot_id": null,
+   "projected": null,
+   "last_rostered_week": 12
   },
   {
    "id": 4429160,
@@ -484,26 +669,29 @@
    "last_rostered_week": 11
   },
   {
-   "id": -16021,
-   "name": "Eagles D/ST",
-   "pos": "DST",
-   "pos_id": 16,
-   "pro_team": 21,
+   "id": 4883647,
+   "name": "Elic Ayomanor",
+   "pos": "WR",
+   "pos_id": 3,
+   "pro_team": 10,
    "eligible": [
-    16,
+    3,
+    4,
+    5,
+    7,
     20,
-    21
+    21,
+    23
    ],
    "weekly": {
-    "1": 5.0,
-    "2": 4.0,
-    "3": -1.0
+    "11": 4.2,
+    "12": 9.8
    },
    "team_id": null,
    "slot": null,
    "slot_id": null,
    "projected": null,
-   "last_rostered_week": 3
+   "last_rostered_week": 12
   },
   {
    "id": 4887558,
@@ -577,6 +765,35 @@
    "last_rostered_week": 9
   },
   {
+   "id": 4685261,
+   "name": "Germie Bernard",
+   "pos": "WR",
+   "pos_id": 3,
+   "pro_team": 23,
+   "eligible": [
+    3,
+    4,
+    5,
+    7,
+    20,
+    21,
+    23,
+    25
+   ],
+   "weekly": {
+    "7": 4.2,
+    "8": 5.5,
+    "10": 1.0,
+    "11": 7.0,
+    "12": 6.3
+   },
+   "team_id": null,
+   "slot": null,
+   "slot_id": null,
+   "projected": null,
+   "last_rostered_week": 12
+  },
+  {
    "id": 3046439,
    "name": "Hunter Henry",
    "pos": "TE",
@@ -604,34 +821,6 @@
    "slot_id": null,
    "projected": null,
    "last_rostered_week": 10
-  },
-  {
-   "id": 4575131,
-   "name": "Jacory Croskey-Merritt",
-   "pos": "RB",
-   "pos_id": 2,
-   "pro_team": 28,
-   "eligible": [
-    2,
-    3,
-    7,
-    20,
-    21,
-    23
-   ],
-   "weekly": {
-    "1": 12.1,
-    "2": 5.3,
-    "3": 4.8,
-    "4": 6.0,
-    "5": 14.2,
-    "6": 0.0
-   },
-   "team_id": null,
-   "slot": null,
-   "slot_id": null,
-   "projected": null,
-   "last_rostered_week": 6
   },
   {
    "id": 4242355,
@@ -832,28 +1021,6 @@
    "last_rostered_week": 7
   },
   {
-   "id": 4360698,
-   "name": "Joe Milton III",
-   "pos": "QB",
-   "pos_id": 1,
-   "pro_team": 21,
-   "eligible": [
-    0,
-    7,
-    20,
-    21
-   ],
-   "weekly": {
-    "9": 13.16,
-    "11": 6.34
-   },
-   "team_id": null,
-   "slot": null,
-   "slot_id": null,
-   "projected": null,
-   "last_rostered_week": 11
-  },
-  {
    "id": 4678008,
    "name": "Jonathon Brooks",
    "pos": "RB",
@@ -875,62 +1042,6 @@
    "slot_id": null,
    "projected": null,
    "last_rostered_week": 1
-  },
-  {
-   "id": 4360569,
-   "name": "Jordan Mason",
-   "pos": "RB",
-   "pos_id": 2,
-   "pro_team": 16,
-   "eligible": [
-    2,
-    3,
-    7,
-    20,
-    21,
-    23
-   ],
-   "weekly": {
-    "1": 11.9,
-    "2": 0.0,
-    "7": 6.8,
-    "8": 2.0,
-    "9": 5.2,
-    "10": 5.9
-   },
-   "team_id": null,
-   "slot": null,
-   "slot_id": null,
-   "projected": null,
-   "last_rostered_week": 10
-  },
-  {
-   "id": 4688813,
-   "name": "Josh Downs",
-   "pos": "WR",
-   "pos_id": 3,
-   "pro_team": 12,
-   "eligible": [
-    3,
-    4,
-    5,
-    7,
-    20,
-    21,
-    23
-   ],
-   "weekly": {
-    "3": 10.2,
-    "4": 3.1,
-    "5": 6.2,
-    "6": 6.7,
-    "7": 2.8
-   },
-   "team_id": null,
-   "slot": null,
-   "slot_id": null,
-   "projected": null,
-   "last_rostered_week": 7
   },
   {
    "id": 3929645,
@@ -1047,7 +1158,7 @@
    "name": "Kendre Miller",
    "pos": "RB",
    "pos_id": 2,
-   "pro_team": 0,
+   "pro_team": 6,
    "eligible": [
     2,
     3,
@@ -1092,31 +1203,6 @@
    "last_rostered_week": 5
   },
   {
-   "id": 4373678,
-   "name": "Khalil Shakir",
-   "pos": "WR",
-   "pos_id": 3,
-   "pro_team": 2,
-   "eligible": [
-    3,
-    4,
-    5,
-    7,
-    20,
-    21,
-    23
-   ],
-   "weekly": {
-    "5": 9.5,
-    "6": 11.4
-   },
-   "team_id": null,
-   "slot": null,
-   "slot_id": null,
-   "projected": null,
-   "last_rostered_week": 6
-  },
-  {
    "id": 4433971,
    "name": "Kyle McCord",
    "pos": "QB",
@@ -1136,6 +1222,37 @@
    "slot_id": null,
    "projected": null,
    "last_rostered_week": 11
+  },
+  {
+   "id": 3917315,
+   "name": "Kyler Murray",
+   "pos": "QB",
+   "pos_id": 1,
+   "pro_team": 16,
+   "eligible": [
+    0,
+    7,
+    20,
+    21
+   ],
+   "weekly": {
+    "1": -0.38,
+    "2": 0.0,
+    "3": 10.42,
+    "4": 11.48,
+    "5": 18.26,
+    "7": 13.9,
+    "8": 19.9,
+    "9": 0.0,
+    "10": 0.0,
+    "11": 0.0,
+    "12": 0.0
+   },
+   "team_id": null,
+   "slot": null,
+   "slot_id": null,
+   "projected": null,
+   "last_rostered_week": 12
   },
   {
    "id": 3916387,
@@ -1166,28 +1283,6 @@
    "slot_id": null,
    "projected": null,
    "last_rostered_week": 10
-  },
-  {
-   "id": -16008,
-   "name": "Lions D/ST",
-   "pos": "DST",
-   "pos_id": 16,
-   "pro_team": 8,
-   "eligible": [
-    16,
-    20,
-    21
-   ],
-   "weekly": {
-    "1": 5.0,
-    "2": -4.0,
-    "11": 6.0
-   },
-   "team_id": null,
-   "slot": null,
-   "slot_id": null,
-   "projected": null,
-   "last_rostered_week": 11
   },
   {
    "id": 4870795,
@@ -1421,34 +1516,6 @@
    "last_rostered_week": 7
   },
   {
-   "id": 4360423,
-   "name": "Michael Penix Jr.",
-   "pos": "QB",
-   "pos_id": 1,
-   "pro_team": 1,
-   "eligible": [
-    0,
-    7,
-    20,
-    21
-   ],
-   "weekly": {
-    "2": 0.0,
-    "3": 14.04,
-    "4": 12.72,
-    "5": 14.4,
-    "6": 23.1,
-    "7": 20.42,
-    "8": -1.9,
-    "10": 12.34
-   },
-   "team_id": null,
-   "slot": null,
-   "slot_id": null,
-   "projected": null,
-   "last_rostered_week": 11
-  },
-  {
    "id": 4035687,
    "name": "Michael Pittman Jr.",
    "pos": "WR",
@@ -1561,6 +1628,123 @@
    "last_rostered_week": 3
   },
   {
+   "id": -16029,
+   "name": "Panthers D/ST",
+   "pos": "DST",
+   "pos_id": 16,
+   "pro_team": 29,
+   "eligible": [
+    16,
+    20,
+    21
+   ],
+   "weekly": {
+    "3": 6.0,
+    "6": 6.0,
+    "7": -3.0,
+    "8": 5.0,
+    "11": 4.0,
+    "12": 7.0
+   },
+   "team_id": null,
+   "slot": null,
+   "slot_id": null,
+   "projected": null,
+   "last_rostered_week": 12
+  },
+  {
+   "id": 4361411,
+   "name": "Pat Freiermuth",
+   "pos": "TE",
+   "pos_id": 4,
+   "pro_team": 23,
+   "eligible": [
+    5,
+    6,
+    7,
+    20,
+    21,
+    23
+   ],
+   "weekly": {
+    "6": 2.1,
+    "7": 3.0,
+    "8": 10.6,
+    "10": 10.5,
+    "11": 6.5,
+    "12": 0.6
+   },
+   "team_id": null,
+   "slot": null,
+   "slot_id": null,
+   "projected": null,
+   "last_rostered_week": 12
+  },
+  {
+   "id": -16017,
+   "name": "Patriots D/ST",
+   "pos": "DST",
+   "pos_id": 16,
+   "pro_team": 17,
+   "eligible": [
+    16,
+    20,
+    21
+   ],
+   "weekly": {
+    "1": 7.0,
+    "2": 20.0,
+    "3": 0.0,
+    "4": 5.0,
+    "5": 6.0,
+    "6": 5.0,
+    "7": -1.0,
+    "8": 9.0,
+    "9": -5.0,
+    "10": -2.0,
+    "12": 11.0
+   },
+   "team_id": null,
+   "slot": null,
+   "slot_id": null,
+   "projected": null,
+   "last_rostered_week": 12
+  },
+  {
+   "id": 4426515,
+   "name": "Puka Nacua",
+   "pos": "WR",
+   "pos_id": 3,
+   "pro_team": 14,
+   "eligible": [
+    3,
+    4,
+    5,
+    7,
+    20,
+    21,
+    23
+   ],
+   "weekly": {
+    "1": 9.9,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 23.2,
+    "5": 29.2,
+    "6": 11.0,
+    "7": 17.8,
+    "8": 19.5,
+    "9": 28.0,
+    "10": 0.0,
+    "12": 0.0
+   },
+   "team_id": null,
+   "slot": null,
+   "slot_id": null,
+   "projected": null,
+   "last_rostered_week": 12
+  },
+  {
    "id": 4429025,
    "name": "Quentin Johnston",
    "pos": "WR",
@@ -1584,34 +1768,6 @@
    "slot_id": null,
    "projected": null,
    "last_rostered_week": 2
-  },
-  {
-   "id": 4568490,
-   "name": "RJ Harvey",
-   "pos": "RB",
-   "pos_id": 2,
-   "pro_team": 7,
-   "eligible": [
-    2,
-    3,
-    7,
-    20,
-    21,
-    23
-   ],
-   "weekly": {
-    "1": 6.1,
-    "2": 0.0,
-    "3": 7.7,
-    "4": 14.3,
-    "7": 13.0,
-    "8": 0.0
-   },
-   "team_id": null,
-   "slot": null,
-   "slot_id": null,
-   "projected": null,
-   "last_rostered_week": 8
   },
   {
    "id": 4697815,
@@ -1724,27 +1880,6 @@
    "last_rostered_week": 7
   },
   {
-   "id": 4432762,
-   "name": "Shedeur Sanders",
-   "pos": "QB",
-   "pos_id": 1,
-   "pro_team": 5,
-   "eligible": [
-    0,
-    7,
-    20,
-    21
-   ],
-   "weekly": {
-    "9": 22.68
-   },
-   "team_id": null,
-   "slot": null,
-   "slot_id": null,
-   "projected": null,
-   "last_rostered_week": 9
-  },
-  {
    "id": 4685201,
    "name": "Tanner McKee",
    "pos": "QB",
@@ -1766,6 +1901,40 @@
    "slot_id": null,
    "projected": null,
    "last_rostered_week": 8
+  },
+  {
+   "id": 3121422,
+   "name": "Terry McLaurin",
+   "pos": "WR",
+   "pos_id": 3,
+   "pro_team": 28,
+   "eligible": [
+    3,
+    4,
+    5,
+    7,
+    20,
+    21,
+    23
+   ],
+   "weekly": {
+    "1": 2.4,
+    "2": 6.0,
+    "3": 16.7,
+    "4": 0.0,
+    "5": 10.2,
+    "6": 3.2,
+    "8": 0.0,
+    "9": 0.0,
+    "10": 0.0,
+    "11": 0.0,
+    "12": 0.0
+   },
+   "team_id": null,
+   "slot": null,
+   "slot_id": null,
+   "projected": null,
+   "last_rostered_week": 12
   },
   {
    "id": 4608810,
@@ -1895,32 +2064,6 @@
    "last_rostered_week": 10
   },
   {
-   "id": 4373626,
-   "name": "Tyler Allgeier",
-   "pos": "RB",
-   "pos_id": 2,
-   "pro_team": 22,
-   "eligible": [
-    2,
-    3,
-    7,
-    20,
-    21,
-    23
-   ],
-   "weekly": {
-    "2": 2.9,
-    "7": 6.4,
-    "8": 33.6,
-    "9": 5.6
-   },
-   "team_id": null,
-   "slot": null,
-   "slot_id": null,
-   "projected": null,
-   "last_rostered_week": 9
-  },
-  {
    "id": 4035671,
    "name": "Tyler Huntley",
    "pos": "QB",
@@ -1990,6 +2133,34 @@
    "last_rostered_week": 10
   },
   {
+   "id": 4429059,
+   "name": "Woody Marks",
+   "pos": "RB",
+   "pos_id": 2,
+   "pro_team": 34,
+   "eligible": [
+    2,
+    3,
+    7,
+    20,
+    21,
+    23
+   ],
+   "weekly": {
+    "6": 9.1,
+    "7": 8.6,
+    "9": 7.9,
+    "10": 7.0,
+    "11": 0.0,
+    "12": 6.8
+   },
+   "team_id": null,
+   "slot": null,
+   "slot_id": null,
+   "projected": null,
+   "last_rostered_week": 12
+  },
+  {
    "id": 4686422,
    "name": "Xavier Hutchinson",
    "pos": "WR",
@@ -2043,32 +2214,6 @@
    "last_rostered_week": 7
   },
   {
-   "id": 4597500,
-   "name": "Adonai Mitchell",
-   "pos": "WR",
-   "pos_id": 3,
-   "pro_team": 20,
-   "eligible": [
-    3,
-    4,
-    5,
-    7,
-    20,
-    21,
-    23
-   ],
-   "weekly": {
-    "9": 0.0,
-    "10": 7.4,
-    "11": 4.0,
-    "12": 14.0
-   },
-   "team_id": 1,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 9.27
-  },
-  {
    "id": 4696981,
    "name": "Cam Skattebo",
    "pos": "RB",
@@ -2093,12 +2238,13 @@
     "9": 0.0,
     "10": 25.7,
     "11": 4.3,
-    "12": 6.8
+    "12": 6.8,
+    "13": 0.0
    },
    "team_id": 1,
-   "slot": "SUPERFLEX",
-   "slot_id": 7,
-   "projected": 16.08
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 0.0
   },
   {
    "id": 4362238,
@@ -2125,12 +2271,13 @@
     "9": 9.0,
     "10": 24.3,
     "11": 6.1,
-    "12": 3.5
+    "12": 3.5,
+    "13": 8.3
    },
    "team_id": 1,
-   "slot": "FLEX",
-   "slot_id": 23,
-   "projected": 14.04
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 10.99
   },
   {
    "id": 4431452,
@@ -2155,7 +2302,8 @@
     "8": 22.46,
     "9": 18.26,
     "10": 3.02,
-    "12": 0.0
+    "12": 0.0,
+    "13": 0.0
    },
    "team_id": 1,
    "slot": "IR",
@@ -2182,12 +2330,13 @@
     "4": 1.5,
     "10": 32.1,
     "11": 22.3,
-    "12": 17.6
+    "12": 17.6,
+    "13": 4.5
    },
    "team_id": 1,
-   "slot": "RB",
-   "slot_id": 2,
-   "projected": 16.35
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 5.82
   },
   {
    "id": 3040151,
@@ -2214,12 +2363,13 @@
     "9": 7.8,
     "10": 10.4,
     "11": 16.9,
-    "12": 12.5
+    "12": 12.5,
+    "13": 13.3
    },
    "team_id": 1,
    "slot": "TE",
    "slot_id": 6,
-   "projected": 10.02
+   "projected": 11.63
   },
   {
    "id": 4695883,
@@ -2246,12 +2396,41 @@
     "9": 4.6,
     "10": 0.3,
     "11": 6.7,
-    "12": 25.2
+    "12": 25.2,
+    "13": 1.5
    },
    "team_id": 1,
    "slot": "WR",
    "slot_id": 4,
-   "projected": 7.46
+   "projected": 9.57
+  },
+  {
+   "id": 4688813,
+   "name": "Josh Downs",
+   "pos": "WR",
+   "pos_id": 3,
+   "pro_team": 12,
+   "eligible": [
+    3,
+    4,
+    5,
+    7,
+    20,
+    21,
+    23
+   ],
+   "weekly": {
+    "3": 10.2,
+    "4": 3.1,
+    "5": 6.2,
+    "6": 6.7,
+    "7": 2.8,
+    "13": 12.6
+   },
+   "team_id": 1,
+   "slot": "WR",
+   "slot_id": 4,
+   "projected": 5.77
   },
   {
    "id": 4608686,
@@ -2277,12 +2456,35 @@
     "8": 0.0,
     "9": 0.0,
     "11": 1.8,
-    "12": 15.4
+    "12": 15.4,
+    "13": 7.3
    },
    "team_id": 1,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 7.27
+   "projected": 7.89
+  },
+  {
+   "id": -16008,
+   "name": "Lions D/ST",
+   "pos": "DST",
+   "pos_id": 16,
+   "pro_team": 8,
+   "eligible": [
+    16,
+    20,
+    21
+   ],
+   "weekly": {
+    "1": 5.0,
+    "2": -4.0,
+    "11": 6.0,
+    "13": 10.0
+   },
+   "team_id": 1,
+   "slot": "DST",
+   "slot_id": 16,
+   "projected": 4.75
   },
   {
    "id": 4685382,
@@ -2309,41 +2511,13 @@
     "9": 6.0,
     "10": 17.0,
     "11": 9.8,
-    "12": 18.9
+    "12": 18.9,
+    "13": 4.9
    },
    "team_id": 1,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 12.98
-  },
-  {
-   "id": -16017,
-   "name": "Patriots D/ST",
-   "pos": "DST",
-   "pos_id": 16,
-   "pro_team": 17,
-   "eligible": [
-    16,
-    20,
-    21
-   ],
-   "weekly": {
-    "1": 7.0,
-    "2": 20.0,
-    "3": 0.0,
-    "4": 5.0,
-    "5": 6.0,
-    "6": 5.0,
-    "7": -1.0,
-    "8": 9.0,
-    "9": -5.0,
-    "10": -2.0,
-    "12": 11.0
-   },
-   "team_id": 1,
-   "slot": "DST",
-   "slot_id": 16,
-   "projected": 5.76
+   "slot": "FLEX",
+   "slot_id": 23,
+   "projected": 13.07
   },
   {
    "id": 4569173,
@@ -2370,12 +2544,13 @@
     "8": 10.5,
     "9": 13.3,
     "10": 1.0,
-    "12": 40.0
+    "12": 40.0,
+    "13": 13.6
    },
    "team_id": 1,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 11.62
+   "slot": "RB",
+   "slot_id": 2,
+   "projected": 12.89
   },
   {
    "id": 4240391,
@@ -2390,12 +2565,13 @@
     21
    ],
    "weekly": {
-    "12": 14.72
+    "12": 14.72,
+    "13": 21.7
    },
    "team_id": 1,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 13.96
+   "slot": "SUPERFLEX",
+   "slot_id": 7,
+   "projected": 12.99
   },
   {
    "id": 4360310,
@@ -2420,12 +2596,13 @@
     "9": 13.58,
     "10": 26.78,
     "11": 12.74,
-    "12": 16.42
+    "12": 16.42,
+    "13": 10.56
    },
    "team_id": 1,
    "slot": "QB",
    "slot_id": 0,
-   "projected": 23.26
+   "projected": 17.18
   },
   {
    "id": 4429615,
@@ -2457,31 +2634,9 @@
     "12": 19.5
    },
    "team_id": 1,
-   "slot": "WR",
-   "slot_id": 4,
-   "projected": 11.58
-  },
-  {
-   "id": -16003,
-   "name": "Bears D/ST",
-   "pos": "DST",
-   "pos_id": 16,
-   "pro_team": 3,
-   "eligible": [
-    16,
-    20,
-    21
-   ],
-   "weekly": {
-    "8": 10.0,
-    "9": 13.0,
-    "11": 15.0,
-    "12": -4.0
-   },
-   "team_id": 2,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 3.71
+   "projected": 0.0
   },
   {
    "id": 4688380,
@@ -2505,12 +2660,13 @@
     "7": 5.74,
     "8": 26.26,
     "11": 22.22,
-    "12": 24.42
+    "12": 24.42,
+    "13": 26.1
    },
    "team_id": 2,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 11.98
+   "slot": "QB",
+   "slot_id": 0,
+   "projected": 14.93
   },
   {
    "id": 4035538,
@@ -2537,12 +2693,13 @@
     "9": 0.0,
     "10": 0.0,
     "11": 13.9,
-    "12": 5.9
+    "12": 5.9,
+    "13": 5.9
    },
    "team_id": 2,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 10.47
+   "projected": 8.2
   },
   {
    "id": 4241478,
@@ -2570,12 +2727,13 @@
     "8": 0.0,
     "9": 0.0,
     "11": 6.6,
-    "12": 37.5
+    "12": 37.5,
+    "13": 14.0
    },
    "team_id": 2,
    "slot": "WR",
    "slot_id": 4,
-   "projected": 11.58
+   "projected": 13.72
   },
   {
    "id": 3043078,
@@ -2606,9 +2764,37 @@
     "12": 9.1
    },
    "team_id": 2,
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 0.0
+  },
+  {
+   "id": 4575131,
+   "name": "Jacory Croskey-Merritt",
+   "pos": "RB",
+   "pos_id": 2,
+   "pro_team": 28,
+   "eligible": [
+    2,
+    3,
+    7,
+    20,
+    21,
+    23
+   ],
+   "weekly": {
+    "1": 12.1,
+    "2": 5.3,
+    "3": 4.8,
+    "4": 6.0,
+    "5": 14.2,
+    "6": 0.0,
+    "13": 11.4
+   },
+   "team_id": 2,
    "slot": "FLEX",
    "slot_id": 23,
-   "projected": 13.38
+   "projected": 11.84
   },
   {
    "id": 3916433,
@@ -2636,12 +2822,13 @@
     "9": 8.5,
     "10": 4.9,
     "11": 10.5,
-    "12": 9.0
+    "12": 9.0,
+    "13": 12.8
    },
    "team_id": 2,
-   "slot": "WR",
-   "slot_id": 4,
-   "projected": 12.09
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 10.37
   },
   {
    "id": 4569987,
@@ -2668,19 +2855,20 @@
     "8": 20.8,
     "10": 6.6,
     "11": 3.9,
-    "12": 5.1
+    "12": 5.1,
+    "13": 10.2
    },
    "team_id": 2,
    "slot": "RB",
    "slot_id": 2,
-   "projected": 13.1
+   "projected": 12.68
   },
   {
-   "id": 3116407,
-   "name": "Mason Rudolph",
+   "id": 4360698,
+   "name": "Joe Milton III",
    "pos": "QB",
    "pos_id": 1,
-   "pro_team": 23,
+   "pro_team": 21,
    "eligible": [
     0,
     7,
@@ -2688,12 +2876,14 @@
     21
    ],
    "weekly": {
-    "12": 9.68
+    "9": 13.16,
+    "11": 6.34,
+    "13": 9.8
    },
    "team_id": 2,
    "slot": "SUPERFLEX",
    "slot_id": 7,
-   "projected": 13.54
+   "projected": 16.06
   },
   {
    "id": 12483,
@@ -2718,12 +2908,13 @@
     "8": 8.28,
     "9": 11.22,
     "10": 19.76,
-    "12": 3.6
+    "12": 3.6,
+    "13": 10.24
    },
    "team_id": 2,
-   "slot": "QB",
-   "slot_id": 0,
-   "projected": 14.73
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 12.01
   },
   {
    "id": 4431299,
@@ -2748,12 +2939,13 @@
     "5": 3.5,
     "9": 14.0,
     "11": 6.5,
-    "12": 23.7
+    "12": 23.7,
+    "13": 27.4
    },
    "team_id": 2,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 9.0
+   "projected": 9.29
   },
   {
    "id": -16026,
@@ -2777,12 +2969,13 @@
     "8": 1.0,
     "9": 10.0,
     "10": 12.0,
-    "12": 3.0
+    "12": 3.0,
+    "13": 13.0
    },
    "team_id": 2,
    "slot": "DST",
    "slot_id": 16,
-   "projected": 6.45
+   "projected": 4.74
   },
   {
    "id": 4685472,
@@ -2810,12 +3003,13 @@
     "9": 13.6,
     "10": 5.0,
     "11": 16.1,
-    "12": 10.7
+    "12": 10.7,
+    "13": 19.9
    },
    "team_id": 2,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 11.06
+   "slot": "WR",
+   "slot_id": 4,
+   "projected": 11.17
   },
   {
    "id": 15847,
@@ -2842,12 +3036,13 @@
     "9": 15.3,
     "10": 4.0,
     "11": 22.4,
-    "12": 9.1
+    "12": 9.1,
+    "13": 4.9
    },
    "team_id": 2,
    "slot": "TE",
    "slot_id": 6,
-   "projected": 9.25
+   "projected": 8.86
   },
   {
    "id": 4427366,
@@ -2878,9 +3073,9 @@
     "12": 2.3
    },
    "team_id": 3,
-   "slot": "FLEX",
-   "slot_id": 23,
-   "projected": 12.26
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 0.0
   },
   {
    "id": -16005,
@@ -2904,12 +3099,13 @@
     "8": 2.0,
     "9": 8.0,
     "10": 5.0,
-    "12": 9.0
+    "12": 9.0,
+    "13": 11.0
    },
    "team_id": 3,
    "slot": "DST",
    "slot_id": 16,
-   "projected": 6.48
+   "projected": 4.28
   },
   {
    "id": 4596448,
@@ -2936,12 +3132,13 @@
     "8": 21.0,
     "9": 26.5,
     "11": 17.5,
-    "12": 28.7
+    "12": 28.7,
+    "13": 19.3
    },
    "team_id": 3,
    "slot": "RB",
    "slot_id": 2,
-   "projected": 19.51
+   "projected": 20.88
   },
   {
    "id": 4241389,
@@ -2970,12 +3167,13 @@
     "9": 28.5,
     "10": 16.7,
     "11": 24.7,
-    "12": 16.9
+    "12": 16.9,
+    "13": 18.4
    },
    "team_id": 3,
    "slot": "WR",
    "slot_id": 4,
-   "projected": 16.99
+   "projected": 16.75
   },
   {
    "id": 4427095,
@@ -2997,12 +3195,13 @@
     "8": 15.1,
     "9": 12.7,
     "10": 0.9,
-    "12": 3.0
+    "12": 3.0,
+    "13": 10.1
    },
    "team_id": 3,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 7.18
+   "projected": 5.41
   },
   {
    "id": 3122840,
@@ -3025,12 +3224,13 @@
     "8": 11.16,
     "9": 0.0,
     "10": 21.38,
-    "12": 17.4
+    "12": 17.4,
+    "13": 0.0
    },
    "team_id": 3,
-   "slot": "SUPERFLEX",
-   "slot_id": 7,
-   "projected": 19.04
+   "slot": "IR",
+   "slot_id": 21,
+   "projected": 0.0
   },
   {
    "id": 4426348,
@@ -3055,12 +3255,13 @@
     "9": 14.56,
     "10": 20.76,
     "11": 17.06,
-    "12": 7.1
+    "12": 7.1,
+    "13": 0.4
    },
    "team_id": 3,
    "slot": "QB",
    "slot_id": 0,
-   "projected": 21.94
+   "projected": 21.63
   },
   {
    "id": 4429205,
@@ -3088,12 +3289,37 @@
     "9": 3.8,
     "10": 0.0,
     "11": 0.0,
-    "12": 0.0
+    "12": 0.0,
+    "13": 4.1
    },
    "team_id": 3,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 0.0
+   "projected": 8.72
+  },
+  {
+   "id": 4682648,
+   "name": "Malachi Fields",
+   "pos": "WR",
+   "pos_id": 3,
+   "pro_team": 19,
+   "eligible": [
+    3,
+    4,
+    5,
+    7,
+    20,
+    21,
+    23,
+    25
+   ],
+   "weekly": {
+    "13": 3.4
+   },
+   "team_id": 3,
+   "slot": "WR",
+   "slot_id": 4,
+   "projected": 8.51
   },
   {
    "id": 4711533,
@@ -3117,36 +3343,13 @@
     "9": 6.9,
     "10": 13.5,
     "11": 7.7,
-    "12": 14.8
+    "12": 14.8,
+    "13": 4.6
    },
    "team_id": 3,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 13.01
-  },
-  {
-   "id": -16029,
-   "name": "Panthers D/ST",
-   "pos": "DST",
-   "pos_id": 16,
-   "pro_team": 29,
-   "eligible": [
-    16,
-    20,
-    21
-   ],
-   "weekly": {
-    "3": 6.0,
-    "6": 6.0,
-    "7": -3.0,
-    "8": 5.0,
-    "11": 4.0,
-    "12": 7.0
-   },
-   "team_id": 3,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 4.77
+   "projected": 12.03
   },
   {
    "id": 4428331,
@@ -3174,45 +3377,34 @@
     "9": 7.4,
     "10": 10.7,
     "11": 8.3,
-    "12": 2.9
+    "12": 2.9,
+    "13": 7.2
    },
    "team_id": 3,
-   "slot": "WR",
-   "slot_id": 4,
-   "projected": 8.58
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 7.99
   },
   {
-   "id": 3121422,
-   "name": "Terry McLaurin",
-   "pos": "WR",
-   "pos_id": 3,
-   "pro_team": 28,
+   "id": 4432762,
+   "name": "Shedeur Sanders",
+   "pos": "QB",
+   "pos_id": 1,
+   "pro_team": 5,
    "eligible": [
-    3,
-    4,
-    5,
+    0,
     7,
     20,
-    21,
-    23
+    21
    ],
    "weekly": {
-    "1": 2.4,
-    "2": 6.0,
-    "3": 16.7,
-    "4": 0.0,
-    "5": 10.2,
-    "6": 3.2,
-    "8": 0.0,
-    "9": 0.0,
-    "10": 0.0,
-    "11": 0.0,
-    "12": 0.0
+    "9": 22.68,
+    "13": 21.86
    },
    "team_id": 3,
-   "slot": "IR",
-   "slot_id": 21,
-   "projected": 0.0
+   "slot": "SUPERFLEX",
+   "slot_id": 7,
+   "projected": 12.39
   },
   {
    "id": 4361307,
@@ -3240,19 +3432,20 @@
     "9": 8.9,
     "10": 6.2,
     "11": 10.3,
-    "12": 15.7
+    "12": 15.7,
+    "13": 11.9
    },
    "team_id": 3,
    "slot": "TE",
    "slot_id": 6,
-   "projected": 11.09
+   "projected": 12.01
   },
   {
-   "id": 4429059,
-   "name": "Woody Marks",
+   "id": 4373626,
+   "name": "Tyler Allgeier",
    "pos": "RB",
    "pos_id": 2,
-   "pro_team": 34,
+   "pro_team": 22,
    "eligible": [
     2,
     3,
@@ -3262,17 +3455,16 @@
     23
    ],
    "weekly": {
-    "6": 9.1,
-    "7": 8.6,
-    "9": 7.9,
-    "10": 7.0,
-    "11": 0.0,
-    "12": 6.8
+    "2": 2.9,
+    "7": 6.4,
+    "8": 33.6,
+    "9": 5.6,
+    "13": 21.3
    },
    "team_id": 3,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 7.6
+   "slot": "FLEX",
+   "slot_id": 23,
+   "projected": 11.68
   },
   {
    "id": 4047646,
@@ -3300,41 +3492,8 @@
     "8": 0.0,
     "9": 0.0,
     "10": 3.7,
-    "12": 0.0
-   },
-   "team_id": 4,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 0.0
-  },
-  {
-   "id": 4360078,
-   "name": "Alec Pierce",
-   "pos": "WR",
-   "pos_id": 3,
-   "pro_team": 11,
-   "eligible": [
-    3,
-    4,
-    5,
-    7,
-    20,
-    21,
-    23
-   ],
-   "weekly": {
-    "1": 8.1,
-    "2": 1.6,
-    "3": 0.0,
-    "4": 0.0,
-    "5": 0.0,
-    "6": 0.0,
-    "7": 0.0,
-    "8": 0.0,
-    "9": 0.0,
-    "10": 0.0,
-    "11": 0.0,
-    "12": 0.0
+    "12": 0.0,
+    "13": 0.0
    },
    "team_id": 4,
    "slot": "IR",
@@ -3357,12 +3516,13 @@
     "5": -3.0,
     "10": 10.0,
     "11": 10.0,
-    "12": 6.0
+    "12": 6.0,
+    "13": 5.0
    },
    "team_id": 4,
    "slot": "DST",
    "slot_id": 16,
-   "projected": 4.01
+   "projected": 7.39
   },
   {
    "id": 4685247,
@@ -3391,7 +3551,7 @@
    "team_id": 4,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 7.63
+   "projected": 0.0
   },
   {
    "id": 4869645,
@@ -3414,12 +3574,13 @@
     "9": 10.0,
     "10": 8.6,
     "11": 4.0,
-    "12": 6.4
+    "12": 6.4,
+    "13": 9.0
    },
    "team_id": 4,
    "slot": "WR",
    "slot_id": 4,
-   "projected": 9.02
+   "projected": 7.83
   },
   {
    "id": 2577417,
@@ -3445,35 +3606,35 @@
     "9": 19.5,
     "10": 34.42,
     "11": 35.9,
-    "12": 25.54
+    "12": 25.54,
+    "13": 7.82
    },
    "team_id": 4,
    "slot": "QB",
    "slot_id": 0,
-   "projected": 19.57
+   "projected": 17.27
   },
   {
-   "id": 3930086,
-   "name": "Dawson Knox",
-   "pos": "TE",
-   "pos_id": 4,
-   "pro_team": 2,
+   "id": -16021,
+   "name": "Eagles D/ST",
+   "pos": "DST",
+   "pos_id": 16,
+   "pro_team": 21,
    "eligible": [
-    5,
-    6,
-    7,
+    16,
     20,
-    21,
-    23
+    21
    ],
    "weekly": {
-    "11": 4.1,
-    "12": 0.0
+    "1": 5.0,
+    "2": 4.0,
+    "3": -1.0,
+    "13": 8.0
    },
    "team_id": 4,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 3.48
+   "projected": 6.86
   },
   {
    "id": 4567750,
@@ -3501,12 +3662,13 @@
     "8": 0.0,
     "9": 5.4,
     "11": 2.8,
-    "12": 16.9
+    "12": 16.9,
+    "13": 8.2
    },
    "team_id": 4,
    "slot": "WR",
    "slot_id": 4,
-   "projected": 8.67
+   "projected": 9.88
   },
   {
    "id": 5083076,
@@ -3533,12 +3695,13 @@
     "8": 18.4,
     "9": 11.2,
     "10": 12.6,
-    "12": 7.9
+    "12": 7.9,
+    "13": 8.6
    },
    "team_id": 4,
    "slot": "TE",
    "slot_id": 6,
-   "projected": 9.41
+   "projected": 7.53
   },
   {
    "id": 2578570,
@@ -3566,9 +3729,9 @@
     "12": 14.44
    },
    "team_id": 4,
-   "slot": "SUPERFLEX",
-   "slot_id": 7,
-   "projected": 11.87
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 0.0
   },
   {
    "id": 4361579,
@@ -3596,12 +3759,13 @@
     "9": 20.4,
     "10": 7.2,
     "11": 22.6,
-    "12": 31.8
+    "12": 31.8,
+    "13": 6.1
    },
    "team_id": 4,
    "slot": "RB",
    "slot_id": 2,
-   "projected": 15.91
+   "projected": 13.73
   },
   {
    "id": 4702555,
@@ -3621,19 +3785,20 @@
    "weekly": {
     "9": 16.8,
     "11": 32.9,
-    "12": 11.2
+    "12": 11.2,
+    "13": 15.8
    },
    "team_id": 4,
    "slot": "FLEX",
    "slot_id": 23,
-   "projected": 14.19
+   "projected": 14.38
   },
   {
-   "id": 3917315,
-   "name": "Kyler Murray",
+   "id": 3116407,
+   "name": "Mason Rudolph",
    "pos": "QB",
    "pos_id": 1,
-   "pro_team": 16,
+   "pro_team": 23,
    "eligible": [
     0,
     7,
@@ -3641,22 +3806,41 @@
     21
    ],
    "weekly": {
-    "1": -0.38,
+    "12": 9.68,
+    "13": 13.64
+   },
+   "team_id": 4,
+   "slot": "SUPERFLEX",
+   "slot_id": 7,
+   "projected": 12.73
+  },
+  {
+   "id": 4568490,
+   "name": "RJ Harvey",
+   "pos": "RB",
+   "pos_id": 2,
+   "pro_team": 7,
+   "eligible": [
+    2,
+    3,
+    7,
+    20,
+    21,
+    23
+   ],
+   "weekly": {
+    "1": 6.1,
     "2": 0.0,
-    "3": 10.42,
-    "4": 11.48,
-    "5": 18.26,
-    "7": 13.9,
-    "8": 19.9,
-    "9": 0.0,
-    "10": 0.0,
-    "11": 0.0,
-    "12": 0.0
+    "3": 7.7,
+    "4": 14.3,
+    "7": 13.0,
+    "8": 0.0,
+    "13": 15.1
    },
    "team_id": 4,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 0.0
+   "projected": 7.38
   },
   {
    "id": 4366031,
@@ -3676,12 +3860,13 @@
    "weekly": {
     "10": 3.6,
     "11": 4.2,
-    "12": 8.4
+    "12": 8.4,
+    "13": 4.5
    },
    "team_id": 4,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 8.75
+   "projected": 6.35
   },
   {
    "id": 3042519,
@@ -3708,12 +3893,13 @@
     "9": 2.6,
     "10": 12.0,
     "11": 10.8,
-    "12": 12.5
+    "12": 12.5,
+    "13": 15.8
    },
    "team_id": 5,
    "slot": "FLEX",
    "slot_id": 23,
-   "projected": 9.4
+   "projected": 9.88
   },
   {
    "id": 4432665,
@@ -3771,12 +3957,13 @@
     "9": 20.34,
     "10": 8.1,
     "11": 15.96,
-    "12": 20.16
+    "12": 20.16,
+    "13": 20.2
    },
    "team_id": 5,
    "slot": "QB",
    "slot_id": 0,
-   "projected": 14.17
+   "projected": 14.65
   },
   {
    "id": 4362619,
@@ -3793,12 +3980,13 @@
     23
    ],
    "weekly": {
-    "12": 21.8
+    "12": 21.8,
+    "13": 2.7
    },
    "team_id": 5,
-   "slot": "RB",
-   "slot_id": 2,
-   "projected": 15.25
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 12.09
   },
   {
    "id": 3117256,
@@ -3817,36 +4005,13 @@
    "weekly": {
     "3": 4.5,
     "4": 1.9,
-    "12": 10.1
+    "12": 10.1,
+    "13": 1.0
    },
    "team_id": 5,
    "slot": "TE",
    "slot_id": 6,
-   "projected": 6.68
-  },
-  {
-   "id": 4883647,
-   "name": "Elic Ayomanor",
-   "pos": "WR",
-   "pos_id": 3,
-   "pro_team": 10,
-   "eligible": [
-    3,
-    4,
-    5,
-    7,
-    20,
-    21,
-    23
-   ],
-   "weekly": {
-    "11": 4.2,
-    "12": 9.8
-   },
-   "team_id": 5,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 5.53
+   "projected": 5.5
   },
   {
    "id": 4362628,
@@ -3874,12 +4039,13 @@
     "9": 26.5,
     "10": 28.6,
     "11": 5.6,
-    "12": 2.0
+    "12": 2.0,
+    "13": 23.2
    },
    "team_id": 5,
    "slot": "WR",
    "slot_id": 4,
-   "projected": 19.61
+   "projected": 16.96
   },
   {
    "id": 4685512,
@@ -3907,12 +4073,13 @@
     "8": 4.7,
     "9": 9.8,
     "10": 10.9,
-    "12": 3.9
+    "12": 3.9,
+    "13": 0.0
    },
    "team_id": 5,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 6.9
+   "projected": 0.0
   },
   {
    "id": -16030,
@@ -3932,12 +4099,13 @@
     "9": 12.0,
     "10": 3.0,
     "11": 5.0,
-    "12": 2.0
+    "12": 2.0,
+    "13": 1.0
    },
    "team_id": 5,
    "slot": "DST",
    "slot_id": 16,
-   "projected": 6.7
+   "projected": 5.56
   },
   {
    "id": 4430878,
@@ -3965,12 +4133,37 @@
     "8": 20.8,
     "9": 8.6,
     "10": 27.1,
-    "12": 23.3
+    "12": 23.3,
+    "13": 4.2
    },
    "team_id": 5,
    "slot": "WR",
    "slot_id": 4,
-   "projected": 17.16
+   "projected": 20.97
+  },
+  {
+   "id": 4879194,
+   "name": "Josh Cameron",
+   "pos": "WR",
+   "pos_id": 3,
+   "pro_team": 30,
+   "eligible": [
+    3,
+    4,
+    5,
+    7,
+    20,
+    21,
+    23,
+    25
+   ],
+   "weekly": {
+    "13": 2.5
+   },
+   "team_id": 5,
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 8.47
   },
   {
    "id": 4567048,
@@ -3997,12 +4190,13 @@
     "9": 34.3,
     "10": 0.0,
     "11": 0.0,
-    "12": 0.0
+    "12": 0.0,
+    "13": 17.5
    },
    "team_id": 5,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 0.0
+   "slot": "RB",
+   "slot_id": 2,
+   "projected": 16.54
   },
   {
    "id": 4371733,
@@ -4022,12 +4216,13 @@
     "1": 2.3,
     "2": 3.0,
     "11": 7.9,
-    "12": 4.3
+    "12": 4.3,
+    "13": 0.0
    },
    "team_id": 5,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 8.03
+   "projected": 0.0
   },
   {
    "id": 3912547,
@@ -4052,41 +4247,13 @@
     "8": 17.52,
     "9": 0.0,
     "10": 0.0,
-    "12": 15.04
+    "12": 15.04,
+    "13": 6.28
    },
    "team_id": 5,
    "slot": "SUPERFLEX",
    "slot_id": 7,
-   "projected": 12.09
-  },
-  {
-   "id": 8439,
-   "name": "Aaron Rodgers",
-   "pos": "QB",
-   "pos_id": 1,
-   "pro_team": 0,
-   "eligible": [
-    0,
-    7,
-    20,
-    21
-   ],
-   "weekly": {
-    "1": 12.54,
-    "2": 3.98,
-    "3": 22.68,
-    "4": 21.96,
-    "5": 22.0,
-    "6": 16.02,
-    "7": 13.08,
-    "8": 4.88,
-    "10": 15.62,
-    "11": 15.98
-   },
-   "team_id": 6,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 0.0
+   "projected": 17.86
   },
   {
    "id": 4374302,
@@ -4114,36 +4281,13 @@
     "9": 12.6,
     "10": 23.8,
     "11": 12.2,
-    "12": 18.1
+    "12": 18.1,
+    "13": 9.1
    },
    "team_id": 6,
    "slot": "WR",
    "slot_id": 4,
-   "projected": 14.52
-  },
-  {
-   "id": 5081432,
-   "name": "Antonio Williams",
-   "pos": "WR",
-   "pos_id": 3,
-   "pro_team": 28,
-   "eligible": [
-    3,
-    4,
-    5,
-    7,
-    20,
-    21,
-    23,
-    25
-   ],
-   "weekly": {
-    "12": 5.2
-   },
-   "team_id": 6,
-   "slot": "FLEX",
-   "slot_id": 23,
-   "projected": 9.5
+   "projected": 15.34
   },
   {
    "id": 4430539,
@@ -4165,12 +4309,13 @@
     "9": 3.2,
     "10": 7.9,
     "11": 3.1,
-    "12": 8.3
+    "12": 8.3,
+    "13": 0.0
    },
    "team_id": 6,
-   "slot": "TE",
-   "slot_id": 6,
-   "projected": 7.54
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 0.0
   },
   {
    "id": 4431611,
@@ -4195,12 +4340,13 @@
     "8": 13.98,
     "9": 12.76,
     "11": 14.34,
-    "12": 25.3
+    "12": 25.3,
+    "13": 21.16
    },
    "team_id": 6,
    "slot": "SUPERFLEX",
    "slot_id": 7,
-   "projected": 15.9
+   "projected": 14.36
   },
   {
    "id": -16012,
@@ -4223,12 +4369,13 @@
     "9": 12.0,
     "10": 9.0,
     "11": 8.0,
-    "12": 11.0
+    "12": 11.0,
+    "13": 8.0
    },
    "team_id": 6,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 5.1
+   "slot": "DST",
+   "slot_id": 16,
+   "projected": 4.68
   },
   {
    "id": 3915416,
@@ -4256,12 +4403,43 @@
     "9": 5.1,
     "10": 17.4,
     "11": 19.1,
-    "12": 2.5
+    "12": 2.5,
+    "13": 5.5
    },
    "team_id": 6,
    "slot": "WR",
    "slot_id": 4,
-   "projected": 10.32
+   "projected": 11.48
+  },
+  {
+   "id": 15864,
+   "name": "Geno Smith",
+   "pos": "QB",
+   "pos_id": 1,
+   "pro_team": 20,
+   "eligible": [
+    0,
+    7,
+    20,
+    21
+   ],
+   "weekly": {
+    "1": 9.3,
+    "3": 26.04,
+    "4": 8.76,
+    "5": 9.98,
+    "6": 11.98,
+    "7": 23.48,
+    "8": 18.0,
+    "9": 7.4,
+    "10": 5.92,
+    "11": 19.44,
+    "12": 13.52
+   },
+   "team_id": 6,
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 0.0
   },
   {
    "id": -16019,
@@ -4278,12 +4456,13 @@
     "6": 1.0,
     "7": 3.0,
     "9": 14.0,
-    "12": 6.0
+    "12": 6.0,
+    "13": -1.0
    },
    "team_id": 6,
-   "slot": "DST",
-   "slot_id": 16,
-   "projected": 6.73
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 3.12
   },
   {
    "id": 3046779,
@@ -4308,12 +4487,13 @@
     "9": 5.3,
     "10": 20.42,
     "11": 20.36,
-    "12": 15.82
+    "12": 15.82,
+    "13": 15.32
    },
    "team_id": 6,
    "slot": "QB",
    "slot_id": 0,
-   "projected": 17.02
+   "projected": 18.69
   },
   {
    "id": 4372016,
@@ -4341,12 +4521,38 @@
     "8": 13.4,
     "9": 2.7,
     "11": 7.6,
-    "12": 7.8
+    "12": 7.8,
+    "13": 8.1
    },
    "team_id": 6,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 7.73
+   "projected": 7.61
+  },
+  {
+   "id": 4373678,
+   "name": "Khalil Shakir",
+   "pos": "WR",
+   "pos_id": 3,
+   "pro_team": 2,
+   "eligible": [
+    3,
+    4,
+    5,
+    7,
+    20,
+    21,
+    23
+   ],
+   "weekly": {
+    "5": 9.5,
+    "6": 11.4,
+    "13": 17.5
+   },
+   "team_id": 6,
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 8.65
   },
   {
    "id": 4430737,
@@ -4373,12 +4579,13 @@
     "8": 12.4,
     "9": 7.6,
     "10": 4.2,
-    "12": 14.5
+    "12": 14.5,
+    "13": 2.0
    },
    "team_id": 6,
    "slot": "RB",
    "slot_id": 2,
-   "projected": 15.45
+   "projected": 14.2
   },
   {
    "id": 4239996,
@@ -4405,12 +4612,13 @@
     "9": 0.0,
     "10": 4.9,
     "11": 7.6,
-    "12": 9.4
+    "12": 9.4,
+    "13": 12.9
    },
    "team_id": 6,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 9.88
+   "slot": "FLEX",
+   "slot_id": 23,
+   "projected": 11.65
   },
   {
    "id": 4572680,
@@ -4437,12 +4645,13 @@
     "8": 14.3,
     "9": 1.4,
     "10": 2.4,
-    "12": 1.9
+    "12": 1.9,
+    "13": 2.7
    },
    "team_id": 6,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 6.81
+   "slot": "TE",
+   "slot_id": 6,
+   "projected": 7.52
   },
   {
    "id": 4361741,
@@ -4467,12 +4676,13 @@
     "9": 25.28,
     "10": 31.66,
     "11": 22.2,
-    "12": 0.0
+    "12": 0.0,
+    "13": 29.32
    },
    "team_id": 7,
-   "slot": "IR",
-   "slot_id": 21,
-   "projected": 0.0
+   "slot": "SUPERFLEX",
+   "slot_id": 7,
+   "projected": 20.43
   },
   {
    "id": 4241416,
@@ -4499,12 +4709,13 @@
     "9": 11.6,
     "10": 31.7,
     "11": 26.0,
-    "12": 42.0
+    "12": 42.0,
+    "13": 11.2
    },
    "team_id": 7,
    "slot": "RB",
    "slot_id": 2,
-   "projected": 16.0
+   "projected": 17.75
   },
   {
    "id": 3121023,
@@ -4531,12 +4742,13 @@
     "8": 5.2,
     "9": 7.5,
     "11": 4.3,
-    "12": 1.4
+    "12": 1.4,
+    "13": 0.0
    },
    "team_id": 7,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 6.3
+   "projected": 0.0
   },
   {
    "id": 4426354,
@@ -4565,40 +4777,13 @@
     "9": 0.0,
     "10": 38.0,
     "11": 20.3,
-    "12": 9.2
+    "12": 9.2,
+    "13": 3.8
    },
    "team_id": 7,
    "slot": "WR",
    "slot_id": 4,
-   "projected": 12.57
-  },
-  {
-   "id": 4685261,
-   "name": "Germie Bernard",
-   "pos": "WR",
-   "pos_id": 3,
-   "pro_team": 23,
-   "eligible": [
-    3,
-    4,
-    5,
-    7,
-    20,
-    21,
-    23,
-    25
-   ],
-   "weekly": {
-    "7": 4.2,
-    "8": 5.5,
-    "10": 1.0,
-    "11": 7.0,
-    "12": 6.3
-   },
-   "team_id": 7,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 5.02
+   "projected": 12.22
   },
   {
    "id": 4361050,
@@ -4625,12 +4810,13 @@
     "9": 13.8,
     "10": 23.2,
     "11": 4.0,
-    "12": 3.5
+    "12": 3.5,
+    "13": 15.2
    },
    "team_id": 7,
    "slot": "TE",
    "slot_id": 6,
-   "projected": 9.88
+   "projected": 8.93
   },
   {
    "id": 4426388,
@@ -4658,12 +4844,13 @@
     "9": 4.5,
     "10": 7.0,
     "11": 17.3,
-    "12": 11.0
+    "12": 11.0,
+    "13": 2.9
    },
    "team_id": 7,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 10.39
+   "slot": "WR",
+   "slot_id": 4,
+   "projected": 10.79
   },
   {
    "id": 3918298,
@@ -4688,12 +4875,13 @@
     "9": 12.86,
     "10": 22.34,
     "11": 12.16,
-    "12": 3.54
+    "12": 3.54,
+    "13": 21.68
    },
    "team_id": 7,
    "slot": "QB",
    "slot_id": 0,
-   "projected": 18.06
+   "projected": 20.34
   },
   {
    "id": 4241464,
@@ -4708,12 +4896,13 @@
     21
    ],
    "weekly": {
-    "12": 16.8
+    "12": 16.8,
+    "13": 0.0
    },
    "team_id": 7,
-   "slot": "SUPERFLEX",
-   "slot_id": 7,
-   "projected": 14.09
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 0.0
   },
   {
    "id": 4685702,
@@ -4740,12 +4929,13 @@
     "8": 5.9,
     "9": 5.0,
     "10": 14.6,
-    "12": 7.6
+    "12": 7.6,
+    "13": 9.4
    },
    "team_id": 7,
-   "slot": "FLEX",
-   "slot_id": 23,
-   "projected": 14.95
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 10.73
   },
   {
    "id": 3929630,
@@ -4772,12 +4962,13 @@
     "8": 11.9,
     "9": 8.2,
     "11": 13.5,
-    "12": 0.7
+    "12": 0.7,
+    "13": 23.3
    },
    "team_id": 7,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 13.54
+   "slot": "FLEX",
+   "slot_id": 23,
+   "projected": 12.29
   },
   {
    "id": -16023,
@@ -4801,12 +4992,13 @@
     "8": 16.0,
     "10": -7.0,
     "11": 7.0,
-    "12": 26.0
+    "12": 26.0,
+    "13": 8.0
    },
    "team_id": 7,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 6.7
+   "slot": "DST",
+   "slot_id": 16,
+   "projected": 5.88
   },
   {
    "id": 4239993,
@@ -4834,11 +5026,12 @@
     "9": 17.7,
     "10": 9.1,
     "11": 11.3,
-    "12": 0.0
+    "12": 0.0,
+    "13": 0.0
    },
    "team_id": 7,
-   "slot": "WR",
-   "slot_id": 4,
+   "slot": "BENCH",
+   "slot_id": 20,
    "projected": 0.0
   },
   {
@@ -4863,12 +5056,13 @@
     "9": 12.0,
     "10": 5.0,
     "11": 15.0,
-    "12": 1.0
+    "12": 1.0,
+    "13": 4.0
    },
    "team_id": 7,
-   "slot": "DST",
-   "slot_id": 16,
-   "projected": 6.95
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 5.66
   },
   {
    "id": 4890973,
@@ -4899,9 +5093,9 @@
     "12": 12.3
    },
    "team_id": 8,
-   "slot": "SUPERFLEX",
-   "slot_id": 7,
-   "projected": 13.68
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 0.0
   },
   {
    "id": 3052587,
@@ -4926,12 +5120,13 @@
     "8": 1.4,
     "9": 7.72,
     "11": 19.08,
-    "12": 14.92
+    "12": 14.92,
+    "13": 19.36
    },
    "team_id": 8,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 14.27
+   "slot": "QB",
+   "slot_id": 0,
+   "projected": 16.52
   },
   {
    "id": 4871023,
@@ -4960,12 +5155,13 @@
     "8": 0.0,
     "10": 0.0,
     "11": 12.8,
-    "12": 18.1
+    "12": 18.1,
+    "13": 27.7
    },
    "team_id": 8,
-   "slot": "FLEX",
-   "slot_id": 23,
-   "projected": 9.21
+   "slot": "WR",
+   "slot_id": 4,
+   "projected": 10.22
   },
   {
    "id": -16028,
@@ -4980,12 +5176,13 @@
    ],
    "weekly": {
     "8": 14.0,
-    "12": 20.0
+    "12": 20.0,
+    "13": 0.0
    },
    "team_id": 8,
    "slot": "DST",
    "slot_id": 16,
-   "projected": 8.01
+   "projected": 4.86
   },
   {
    "id": 4832800,
@@ -5012,12 +5209,35 @@
     "8": 6.7,
     "9": 12.8,
     "10": 2.1,
-    "12": 0.0
+    "12": 0.0,
+    "13": 2.4
    },
    "team_id": 8,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 0.0
+   "projected": 7.79
+  },
+  {
+   "id": 4040761,
+   "name": "Devin Singletary",
+   "pos": "RB",
+   "pos_id": 2,
+   "pro_team": 19,
+   "eligible": [
+    2,
+    3,
+    7,
+    20,
+    21,
+    23
+   ],
+   "weekly": {
+    "13": 10.2
+   },
+   "team_id": 8,
+   "slot": "FLEX",
+   "slot_id": 23,
+   "projected": 11.4
   },
   {
    "id": 4426502,
@@ -5045,12 +5265,13 @@
     "8": 1.3,
     "9": 9.3,
     "10": 13.9,
-    "12": 13.8
+    "12": 13.8,
+    "13": 18.8
    },
    "team_id": 8,
    "slot": "WR",
    "slot_id": 4,
-   "projected": 11.43
+   "projected": 12.86
   },
   {
    "id": 4837248,
@@ -5075,9 +5296,9 @@
     "12": 11.96
    },
    "team_id": 8,
-   "slot": "QB",
-   "slot_id": 0,
-   "projected": 15.13
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 0.0
   },
   {
    "id": 4379399,
@@ -5104,12 +5325,13 @@
     "9": 16.7,
     "10": 21.7,
     "11": 16.2,
-    "12": 19.0
+    "12": 19.0,
+    "13": 13.3
    },
    "team_id": 8,
    "slot": "RB",
    "slot_id": 2,
-   "projected": 13.54
+   "projected": 17.58
   },
   {
    "id": 4047365,
@@ -5134,12 +5356,13 @@
     "8": 20.2,
     "9": 0.5,
     "10": 0.0,
-    "12": 0.0
+    "12": 0.0,
+    "13": 9.2
    },
    "team_id": 8,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 0.0
+   "slot": "SUPERFLEX",
+   "slot_id": 7,
+   "projected": 12.19
   },
   {
    "id": 4870653,
@@ -5164,39 +5387,13 @@
     "8": 5.2,
     "9": 16.8,
     "10": 10.2,
-    "12": 8.8
-   },
-   "team_id": 8,
-   "slot": "WR",
-   "slot_id": 4,
-   "projected": 10.31
-  },
-  {
-   "id": 4361411,
-   "name": "Pat Freiermuth",
-   "pos": "TE",
-   "pos_id": 4,
-   "pro_team": 23,
-   "eligible": [
-    5,
-    6,
-    7,
-    20,
-    21,
-    23
-   ],
-   "weekly": {
-    "6": 2.1,
-    "7": 3.0,
-    "8": 10.6,
-    "10": 10.5,
-    "11": 6.5,
-    "12": 0.6
+    "12": 8.8,
+    "13": 15.9
    },
    "team_id": 8,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 5.89
+   "projected": 7.34
   },
   {
    "id": -16014,
@@ -5220,12 +5417,13 @@
     "8": 11.0,
     "9": 11.0,
     "10": 16.0,
-    "12": 12.0
+    "12": 12.0,
+    "13": 4.0
    },
    "team_id": 8,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 7.76
+   "projected": 4.83
   },
   {
    "id": 4430027,
@@ -5252,12 +5450,13 @@
     "9": 5.2,
     "10": 2.1,
     "11": 7.7,
-    "12": 12.4
+    "12": 12.4,
+    "13": 3.8
    },
    "team_id": 8,
    "slot": "TE",
    "slot_id": 6,
-   "projected": 8.93
+   "projected": 8.95
   },
   {
    "id": -16004,
@@ -5274,12 +5473,13 @@
     "3": 0.0,
     "8": 2.0,
     "11": 0.0,
-    "12": 7.0
+    "12": 7.0,
+    "13": 3.0
    },
    "team_id": 9,
    "slot": "DST",
    "slot_id": 16,
-   "projected": 6.5
+   "projected": 7.02
   },
   {
    "id": 4430807,
@@ -5306,12 +5506,13 @@
     "8": 7.6,
     "9": 23.7,
     "10": 15.7,
-    "12": 25.3
+    "12": 25.3,
+    "13": 12.2
    },
    "team_id": 9,
    "slot": "RB",
    "slot_id": 2,
-   "projected": 16.11
+   "projected": 19.42
   },
   {
    "id": 4569618,
@@ -5343,9 +5544,9 @@
     "12": 9.4
    },
    "team_id": 9,
-   "slot": "SUPERFLEX",
-   "slot_id": 7,
-   "projected": 11.59
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 0.0
   },
   {
    "id": 4433970,
@@ -5364,19 +5565,20 @@
     "9": 7.28,
     "10": 17.12,
     "11": 14.22,
-    "12": 12.62
+    "12": 12.62,
+    "13": 14.02
    },
    "team_id": 9,
    "slot": "QB",
    "slot_id": 0,
-   "projected": 16.51
+   "projected": 15.29
   },
   {
    "id": 4241985,
    "name": "J.K. Dobbins",
    "pos": "RB",
    "pos_id": 2,
-   "pro_team": 7,
+   "pro_team": 30,
    "eligible": [
     2,
     3,
@@ -5426,12 +5628,13 @@
     "8": 21.52,
     "9": 36.18,
     "10": 10.8,
-    "12": 8.62
+    "12": 8.62,
+    "13": 23.76
    },
    "team_id": 9,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 12.25
+   "slot": "SUPERFLEX",
+   "slot_id": 7,
+   "projected": 16.51
   },
   {
    "id": 4038941,
@@ -5456,12 +5659,13 @@
     "9": 10.42,
     "10": 16.26,
     "11": 22.44,
-    "12": 0.0
+    "12": 0.0,
+    "13": 4.96
    },
    "team_id": 9,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 0.0
+   "projected": 12.6
   },
   {
    "id": 4262921,
@@ -5489,12 +5693,13 @@
     "9": 7.3,
     "10": 11.9,
     "11": 10.2,
-    "12": 11.4
+    "12": 11.4,
+    "13": 34.4
    },
    "team_id": 9,
    "slot": "WR",
    "slot_id": 4,
-   "projected": 16.79
+   "projected": 14.94
   },
   {
    "id": 4685278,
@@ -5522,12 +5727,13 @@
     "8": 15.1,
     "9": 17.2,
     "11": 2.3,
-    "12": 6.0
+    "12": 6.0,
+    "13": 6.0
    },
    "team_id": 9,
    "slot": "FLEX",
    "slot_id": 23,
-   "projected": 10.45
+   "projected": 9.31
   },
   {
    "id": 4701936,
@@ -5555,12 +5761,13 @@
     "8": 17.4,
     "9": 27.4,
     "10": 9.5,
-    "12": 4.4
+    "12": 4.4,
+    "13": 22.6
    },
    "team_id": 9,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 13.0
+   "slot": "WR",
+   "slot_id": 4,
+   "projected": 13.55
   },
   {
    "id": 3116164,
@@ -5583,12 +5790,13 @@
     "9": 2.1,
     "10": 1.4,
     "11": 10.2,
-    "12": 1.6
+    "12": 1.6,
+    "13": 1.7
    },
    "team_id": 9,
    "slot": "TE",
    "slot_id": 6,
-   "projected": 8.02
+   "projected": 6.65
   },
   {
    "id": -16009,
@@ -5604,12 +5812,13 @@
    "weekly": {
     "4": 10.0,
     "10": 4.0,
-    "12": 2.0
+    "12": 2.0,
+    "13": 10.0
    },
    "team_id": 9,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 4.16
+   "projected": 7.12
   },
   {
    "id": 4432620,
@@ -5637,11 +5846,12 @@
     "9": 13.1,
     "10": 24.7,
     "11": 14.3,
-    "12": 0.0
+    "12": 0.0,
+    "13": 0.0
    },
    "team_id": 9,
-   "slot": "WR",
-   "slot_id": 4,
+   "slot": "BENCH",
+   "slot_id": 20,
    "projected": 0.0
   },
   {
@@ -5664,12 +5874,13 @@
     "7": 1.0,
     "9": 19.0,
     "10": -1.0,
-    "12": 16.0
+    "12": 16.0,
+    "13": 7.0
    },
    "team_id": 12,
-   "slot": "DST",
-   "slot_id": 16,
-   "projected": 7.39
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 6.82
   },
   {
    "id": 4882093,
@@ -5696,11 +5907,12 @@
     "9": 8.9,
     "10": 18.8,
     "11": 6.8,
-    "12": 0.0
+    "12": 0.0,
+    "13": 0.0
    },
    "team_id": 12,
-   "slot": "FLEX",
-   "slot_id": 23,
+   "slot": "BENCH",
+   "slot_id": 20,
    "projected": 0.0
   },
   {
@@ -5717,12 +5929,13 @@
    "weekly": {
     "2": 4.0,
     "11": -1.0,
-    "12": -4.0
+    "12": -4.0,
+    "13": 11.0
    },
    "team_id": 12,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 6.07
+   "slot": "DST",
+   "slot_id": 16,
+   "projected": 7.1
   },
   {
    "id": 4432577,
@@ -5747,45 +5960,13 @@
     "9": 35.36,
     "10": 20.44,
     "11": 20.46,
-    "12": 24.54
+    "12": 24.54,
+    "13": 11.82
    },
    "team_id": 12,
    "slot": "SUPERFLEX",
    "slot_id": 7,
-   "projected": 21.38
-  },
-  {
-   "id": 3128429,
-   "name": "Courtland Sutton",
-   "pos": "WR",
-   "pos_id": 3,
-   "pro_team": 7,
-   "eligible": [
-    3,
-    4,
-    5,
-    7,
-    20,
-    21,
-    23
-   ],
-   "weekly": {
-    "1": 2.1,
-    "2": 4.0,
-    "3": 6.1,
-    "4": 0.9,
-    "5": 8.8,
-    "6": 2.9,
-    "7": 6.0,
-    "8": 7.3,
-    "9": 13.0,
-    "11": 0.0,
-    "12": 0.9
-   },
-   "team_id": 12,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 5.83
+   "projected": 15.19
   },
   {
    "id": 4242335,
@@ -5816,9 +5997,37 @@
     "12": 31.4
    },
    "team_id": 12,
-   "slot": "RB",
-   "slot_id": 2,
-   "projected": 13.02
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 0.0
+  },
+  {
+   "id": 4360569,
+   "name": "Jordan Mason",
+   "pos": "RB",
+   "pos_id": 2,
+   "pro_team": 16,
+   "eligible": [
+    2,
+    3,
+    7,
+    20,
+    21,
+    23
+   ],
+   "weekly": {
+    "1": 11.9,
+    "2": 0.0,
+    "7": 6.8,
+    "8": 2.0,
+    "9": 5.2,
+    "10": 5.9,
+    "13": 11.5
+   },
+   "team_id": 12,
+   "slot": "FLEX",
+   "slot_id": 23,
+   "projected": 10.39
   },
   {
    "id": 4880281,
@@ -5839,12 +6048,13 @@
    "weekly": {
     "10": 13.5,
     "11": 1.5,
-    "12": 5.3
+    "12": 5.3,
+    "13": 4.8
    },
    "team_id": 12,
    "slot": "WR",
    "slot_id": 4,
-   "projected": 7.54
+   "projected": 6.52
   },
   {
    "id": 4612826,
@@ -5870,12 +6080,13 @@
     "6": 2.2,
     "8": 10.6,
     "9": 0.0,
-    "12": 4.8
+    "12": 4.8,
+    "13": 14.2
    },
    "team_id": 12,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 9.65
+   "projected": 8.81
   },
   {
    "id": 4595348,
@@ -5903,12 +6114,13 @@
     "9": 6.8,
     "10": 4.9,
     "11": 15.0,
-    "12": 9.7
+    "12": 9.7,
+    "13": 3.7
    },
    "team_id": 12,
    "slot": "WR",
    "slot_id": 4,
-   "projected": 13.51
+   "projected": 12.54
   },
   {
    "id": 3139477,
@@ -5933,45 +6145,13 @@
     "9": 16.48,
     "10": 35.42,
     "11": 24.96,
-    "12": 7.16
+    "12": 7.16,
+    "13": 13.2
    },
    "team_id": 12,
    "slot": "QB",
    "slot_id": 0,
-   "projected": 17.28
-  },
-  {
-   "id": 4426515,
-   "name": "Puka Nacua",
-   "pos": "WR",
-   "pos_id": 3,
-   "pro_team": 14,
-   "eligible": [
-    3,
-    4,
-    5,
-    7,
-    20,
-    21,
-    23
-   ],
-   "weekly": {
-    "1": 9.9,
-    "2": 0.0,
-    "3": 0.0,
-    "4": 23.2,
-    "5": 29.2,
-    "6": 11.0,
-    "7": 17.8,
-    "8": 19.5,
-    "9": 28.0,
-    "10": 0.0,
-    "12": 0.0
-   },
-   "team_id": 12,
-   "slot": "IR",
-   "slot_id": 21,
-   "projected": 0.0
+   "projected": 14.56
   },
   {
    "id": 4036133,
@@ -5998,12 +6178,13 @@
     "9": 5.3,
     "10": 0.0,
     "11": 8.5,
-    "12": 15.8
+    "12": 15.8,
+    "13": 8.8
    },
    "team_id": 12,
    "slot": "TE",
    "slot_id": 6,
-   "projected": 8.62
+   "projected": 9.42
   },
   {
    "id": 4431459,
@@ -6036,7 +6217,7 @@
    "team_id": 12,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 5.81
+   "projected": 0.0
   },
   {
    "id": 4426385,
@@ -6063,12 +6244,35 @@
     "8": 4.4,
     "9": 9.1,
     "10": 9.4,
-    "12": 8.5
+    "12": 8.5,
+    "13": 25.5
    },
    "team_id": 12,
+   "slot": "RB",
+   "slot_id": 2,
+   "projected": 15.17
+  },
+  {
+   "id": 4576297,
+   "name": "AJ Barner",
+   "pos": "TE",
+   "pos_id": 4,
+   "pro_team": 26,
+   "eligible": [
+    5,
+    6,
+    7,
+    20,
+    21,
+    23
+   ],
+   "weekly": {
+    "13": 16.1
+   },
+   "team_id": 14,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 10.63
+   "projected": 7.98
   },
   {
    "id": 4429096,
@@ -6095,12 +6299,13 @@
     "8": 13.3,
     "9": 11.8,
     "10": 19.4,
-    "12": 27.5
+    "12": 27.5,
+    "13": 12.0
    },
    "team_id": 14,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 13.15
+   "slot": "RB",
+   "slot_id": 2,
+   "projected": 14.12
   },
   {
    "id": 4426338,
@@ -6125,12 +6330,13 @@
     "8": 19.28,
     "9": 15.68,
     "11": 11.5,
-    "12": 1.46
+    "12": 1.46,
+    "13": 22.42
    },
    "team_id": 14,
-   "slot": "QB",
-   "slot_id": 0,
-   "projected": 12.7
+   "slot": "SUPERFLEX",
+   "slot_id": 7,
+   "projected": 15.12
   },
   {
    "id": 4360635,
@@ -6150,12 +6356,13 @@
     "8": 2.2,
     "9": 8.7,
     "11": 8.6,
-    "12": 4.8
+    "12": 4.8,
+    "13": 2.2
    },
    "team_id": 14,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 7.48
+   "slot": "TE",
+   "slot_id": 6,
+   "projected": 7.03
   },
   {
    "id": 3117251,
@@ -6182,12 +6389,13 @@
     "9": 21.7,
     "10": 44.3,
     "11": 13.2,
-    "12": 16.6
+    "12": 16.6,
+    "13": 22.3
    },
    "team_id": 14,
    "slot": "FLEX",
    "slot_id": 23,
-   "projected": 16.1
+   "projected": 17.97
   },
   {
    "id": 4248528,
@@ -6215,12 +6423,13 @@
     "8": 13.3,
     "9": 26.6,
     "10": 5.2,
-    "12": 14.5
+    "12": 14.5,
+    "13": 18.3
    },
    "team_id": 14,
    "slot": "WR",
    "slot_id": 4,
-   "projected": 10.76
+   "projected": 12.07
   },
   {
    "id": 4723086,
@@ -6247,12 +6456,13 @@
     "8": 8.0,
     "9": 7.4,
     "11": 10.4,
-    "12": -1.0
+    "12": -1.0,
+    "13": 0.0
    },
    "team_id": 14,
-   "slot": "TE",
-   "slot_id": 6,
-   "projected": 8.28
+   "slot": "IR",
+   "slot_id": 21,
+   "projected": 0.0
   },
   {
    "id": 4259545,
@@ -6279,12 +6489,13 @@
     "8": 26.9,
     "9": 3.1,
     "11": 10.9,
-    "12": 25.7
+    "12": 25.7,
+    "13": 3.5
    },
    "team_id": 14,
-   "slot": "RB",
-   "slot_id": 2,
-   "projected": 12.85
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 12.58
   },
   {
    "id": 3915511,
@@ -6309,12 +6520,13 @@
     "9": 29.54,
     "10": 33.16,
     "11": 19.9,
-    "12": 19.14
+    "12": 19.14,
+    "13": 10.24
    },
    "team_id": 14,
-   "slot": "SUPERFLEX",
-   "slot_id": 7,
-   "projected": 22.38
+   "slot": "QB",
+   "slot_id": 0,
+   "projected": 19.14
   },
   {
    "id": 16737,
@@ -6342,12 +6554,13 @@
     "9": 0.0,
     "10": 0.0,
     "11": 19.9,
-    "12": 4.9
+    "12": 4.9,
+    "13": 7.4
    },
    "team_id": 14,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 10.85
+   "slot": "WR",
+   "slot_id": 4,
+   "projected": 12.41
   },
   {
    "id": 4258173,
@@ -6375,12 +6588,13 @@
     "9": 13.5,
     "10": 19.9,
     "11": 13.3,
-    "12": 13.2
+    "12": 13.2,
+    "13": 3.0
    },
    "team_id": 14,
-   "slot": "WR",
-   "slot_id": 4,
-   "projected": 12.87
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 10.31
   },
   {
    "id": 2976212,
@@ -6408,12 +6622,13 @@
     "9": 6.6,
     "10": 17.3,
     "11": 6.5,
-    "12": 10.1
+    "12": 10.1,
+    "13": 4.5
    },
    "team_id": 14,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 10.57
+   "projected": 10.48
   },
   {
    "id": 3916148,
@@ -6440,12 +6655,13 @@
     "8": 27.2,
     "10": 19.9,
     "11": 11.0,
-    "12": 11.7
+    "12": 11.7,
+    "13": 11.2
    },
    "team_id": 14,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 12.81
+   "projected": 15.42
   },
   {
    "id": -16016,
@@ -6469,12 +6685,42 @@
     "9": 6.0,
     "10": 21.0,
     "11": 0.0,
-    "12": 17.0
+    "12": 17.0,
+    "13": 6.0
    },
    "team_id": 14,
    "slot": "DST",
    "slot_id": 16,
-   "projected": 6.29
+   "projected": 5.8
+  },
+  {
+   "id": -16007,
+   "name": "Broncos D/ST",
+   "pos": "DST",
+   "pos_id": 16,
+   "pro_team": 7,
+   "eligible": [
+    16,
+    20,
+    21
+   ],
+   "weekly": {
+    "1": 2.0,
+    "2": 9.0,
+    "3": 9.0,
+    "4": 1.0,
+    "5": 14.0,
+    "6": 11.0,
+    "7": 3.0,
+    "8": 1.0,
+    "9": 6.0,
+    "11": 12.0,
+    "13": 10.0
+   },
+   "team_id": 15,
+   "slot": "DST",
+   "slot_id": 16,
+   "projected": 7.62
   },
   {
    "id": 4361370,
@@ -6502,33 +6748,13 @@
     "9": 13.3,
     "10": 4.5,
     "11": 14.7,
-    "12": 16.4
+    "12": 16.4,
+    "13": 1.4
    },
    "team_id": 15,
    "slot": "WR",
    "slot_id": 4,
-   "projected": 10.86
-  },
-  {
-   "id": -16011,
-   "name": "Colts D/ST",
-   "pos": "DST",
-   "pos_id": 16,
-   "pro_team": 11,
-   "eligible": [
-    16,
-    20,
-    21
-   ],
-   "weekly": {
-    "10": 14.0,
-    "11": 2.0,
-    "12": 4.0
-   },
-   "team_id": 15,
-   "slot": "DST",
-   "slot_id": 16,
-   "projected": 4.97
+   "projected": 11.05
   },
   {
    "id": 4047650,
@@ -6556,19 +6782,20 @@
     "8": 0.9,
     "10": 14.4,
     "11": 0.7,
-    "12": 11.1
+    "12": 11.1,
+    "13": 7.9
    },
    "team_id": 15,
    "slot": "WR",
    "slot_id": 4,
-   "projected": 8.07
+   "projected": 8.3
   },
   {
-   "id": 2576925,
-   "name": "Darren Waller",
+   "id": 4385690,
+   "name": "Dalton Kincaid",
    "pos": "TE",
    "pos_id": 4,
-   "pro_team": 29,
+   "pro_team": 2,
    "eligible": [
     5,
     6,
@@ -6578,14 +6805,22 @@
     23
    ],
    "weekly": {
-    "10": 3.4,
-    "11": 5.7,
-    "12": 1.9
+    "1": 15.5,
+    "2": 19.0,
+    "3": 2.8,
+    "4": 1.2,
+    "5": 3.2,
+    "6": 7.3,
+    "8": 16.6,
+    "9": 4.3,
+    "10": 6.8,
+    "11": 0.0,
+    "13": 12.1
    },
    "team_id": 15,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 5.86
+   "slot": "SUPERFLEX",
+   "slot_id": 7,
+   "projected": 6.52
   },
   {
    "id": 16800,
@@ -6613,7 +6848,8 @@
     "8": 0.0,
     "9": 0.0,
     "10": 0.0,
-    "12": 0.0
+    "12": 0.0,
+    "13": 0.0
    },
    "team_id": 15,
    "slot": "IR",
@@ -6643,42 +6879,13 @@
     "7": 0.0,
     "10": 24.4,
     "11": 6.2,
-    "12": 13.9
+    "12": 13.9,
+    "13": 0.0
    },
    "team_id": 15,
-   "slot": "FLEX",
-   "slot_id": 23,
-   "projected": 8.4
-  },
-  {
-   "id": 15864,
-   "name": "Geno Smith",
-   "pos": "QB",
-   "pos_id": 1,
-   "pro_team": 20,
-   "eligible": [
-    0,
-    7,
-    20,
-    21
-   ],
-   "weekly": {
-    "1": 9.3,
-    "3": 26.04,
-    "4": 8.76,
-    "5": 9.98,
-    "6": 11.98,
-    "7": 23.48,
-    "8": 18.0,
-    "9": 7.4,
-    "10": 5.92,
-    "11": 19.44,
-    "12": 13.52
-   },
-   "team_id": 15,
-   "slot": "SUPERFLEX",
-   "slot_id": 7,
-   "projected": 15.49
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 0.0
   },
   {
    "id": 4429795,
@@ -6705,12 +6912,13 @@
     "9": 13.4,
     "10": 40.7,
     "11": 25.8,
-    "12": 45.7
+    "12": 45.7,
+    "13": 21.0
    },
    "team_id": 15,
    "slot": "RB",
    "slot_id": 2,
-   "projected": 23.95
+   "projected": 26.28
   },
   {
    "id": 4870808,
@@ -6739,7 +6947,8 @@
     "9": 0.0,
     "10": 0.0,
     "11": 0.0,
-    "12": 0.0
+    "12": 0.0,
+    "13": 0.0
    },
    "team_id": 15,
    "slot": "BENCH",
@@ -6767,12 +6976,13 @@
     "9": 12.64,
     "10": 15.38,
     "11": 7.4,
-    "12": 9.24
+    "12": 9.24,
+    "13": 21.68
    },
    "team_id": 15,
    "slot": "QB",
    "slot_id": 0,
-   "projected": 17.4
+   "projected": 15.38
   },
   {
    "id": 4360248,
@@ -6799,12 +7009,41 @@
     "8": 1.6,
     "9": 3.8,
     "10": 5.0,
-    "12": 3.4
+    "12": 3.4,
+    "13": 5.9
    },
    "team_id": 15,
    "slot": "TE",
    "slot_id": 6,
-   "projected": 6.55
+   "projected": 6.82
+  },
+  {
+   "id": 4360423,
+   "name": "Michael Penix Jr.",
+   "pos": "QB",
+   "pos_id": 1,
+   "pro_team": 1,
+   "eligible": [
+    0,
+    7,
+    20,
+    21
+   ],
+   "weekly": {
+    "2": 0.0,
+    "3": 14.04,
+    "4": 12.72,
+    "5": 14.4,
+    "6": 23.1,
+    "7": 20.42,
+    "8": -1.9,
+    "10": 12.34,
+    "13": 0.0
+   },
+   "team_id": 15,
+   "slot": "BENCH",
+   "slot_id": 20,
+   "projected": 13.97
   },
   {
    "id": 4038815,
@@ -6829,12 +7068,13 @@
     "8": 11.6,
     "10": 4.4,
     "11": 5.4,
-    "12": 5.9
+    "12": 5.9,
+    "13": -0.2
    },
    "team_id": 15,
-   "slot": "BENCH",
-   "slot_id": 20,
-   "projected": 7.44
+   "slot": "FLEX",
+   "slot_id": 23,
+   "projected": 6.88
   },
   {
    "id": 4428718,
@@ -6862,7 +7102,7 @@
    "team_id": 15,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 6.95
+   "projected": 0.0
   },
   {
    "id": 4360689,
@@ -6887,12 +7127,13 @@
     "9": 19.7,
     "10": 9.98,
     "11": 14.28,
-    "12": 13.22
+    "12": 13.22,
+    "13": 0.0
    },
    "team_id": 15,
    "slot": "BENCH",
    "slot_id": 20,
-   "projected": 13.61
+   "projected": 0.0
   }
  ]
 }
